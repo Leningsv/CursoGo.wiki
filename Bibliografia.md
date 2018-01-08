@@ -1,5 +1,5 @@
+1. Tutorial GIT: http://rogerdudler.github.io/git-guide/index.es.html
+
 1. GO Descargas: https://golang.org/dl/
 
 1. Videos Tutorial Basico GO: https://www.youtube.com/watch?v=e37Q4SLC-30&list=PL5xUG_nwNj8oJ3i2L6npuRgIm5G4sFy_D&index=1
-
-1. Tutorial GIT: http://rogerdudler.github.io/git-guide/index.es.html
