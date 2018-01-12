@@ -11,3 +11,5 @@
 1. Go + MongoDB (Coneccion DB): https://labix.org/mgo 
 
 1. **Go + MongoDB ODM**: https://github.com/zebresel-com/mongodm
+
+1. Debug GO VSC (Tomar en cuenta, no se permite el debug en caso de cualquier error u advertencia): https://github.com/Microsoft/vscode-go/wiki/Debugging-Go-code-using-VS-Code
