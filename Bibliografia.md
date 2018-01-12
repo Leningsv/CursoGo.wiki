@@ -5,3 +5,5 @@
 1. Videos Tutorial Basico GO: https://www.youtube.com/watch?v=e37Q4SLC-30&list=PL5xUG_nwNj8oJ3i2L6npuRgIm5G4sFy_D&index=1
 
 1. Goland + Token + Servicios API: https://www.thepolyglotdeveloper.com/2017/03/authenticate-a-golang-api-with-json-web-tokens/
+
+1. Run MongoDB + Windows: https://stackoverflow.com/questions/20796714/how-do-i-start-mongo-db-from-windows
