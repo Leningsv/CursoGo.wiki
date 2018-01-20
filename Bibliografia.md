@@ -13,3 +13,5 @@
 1. **Go + MongoDB ODM**: https://github.com/zebresel-com/mongodm
 
 1. Debug GO VSC (Tomar en cuenta, no se permite el debug en caso de cualquier error u advertencia): https://github.com/Microsoft/vscode-go/wiki/Debugging-Go-code-using-VS-Code
+
+1. Obtencion Id en insert mongo: https://stackoverflow.com/questions/22497957/how-can-i-get-last-inserted-objectid-with-golang-mgo-mongodb-driver 
