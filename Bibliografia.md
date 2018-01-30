@@ -17,3 +17,5 @@
 1. Obtencion Id afeter Insert mongo: https://stackoverflow.com/questions/22497957/how-can-i-get-last-inserted-objectid-with-golang-mgo-mongodb-driver 
 
 1. Testing Go: https://smartystreets.com/blog/2015/02/go-testing-part-1-vanillla
+
+1. Configuracion CORS: https://stackoverflow.com/questions/40985920/making-golang-gorilla-cors-handler-work
