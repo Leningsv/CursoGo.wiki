@@ -19,3 +19,5 @@
 1. Testing Go: https://smartystreets.com/blog/2015/02/go-testing-part-1-vanillla
 
 1. Configuracion CORS: https://stackoverflow.com/questions/40985920/making-golang-gorilla-cors-handler-work
+
+1. Encoding y Decoding http: https://kev.inburke.com/kevin/golang-json-http/
