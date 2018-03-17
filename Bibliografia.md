@@ -21,3 +21,5 @@
 1. Configuracion CORS: https://stackoverflow.com/questions/40985920/making-golang-gorilla-cors-handler-work
 
 1. Encoding y Decoding http: https://kev.inburke.com/kevin/golang-json-http/
+
+1. Creacion Index MGO: http://blog.mattyw.net/blog/2013/06/12/unique-contraint-in-mongo/
