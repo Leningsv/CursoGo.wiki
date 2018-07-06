@@ -1,3 +1,5 @@
+1. Documento Curso GO: https://goo.gl/PHKgO7
+
 1. Tutorial GIT: http://rogerdudler.github.io/git-guide/index.es.html
 
 1. GO Descargas: https://golang.org/dl/
